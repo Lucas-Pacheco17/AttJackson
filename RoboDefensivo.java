@@ -1,18 +1,17 @@
 public class RoboDefensivo extends Robo {
-    public RoboDefensivo(int codigo, String nome, int ataque, int defesa, int energia, int win, int lose, int ponto) {
- 
-        super(codigo, nome, ataque, defesa, energia, win, lose, ponto);
- 
+    public RoboDefensivo(int codigo, String nome, int ataque, int defesa, int energia, int win, int lose, int empate, int combate, int ponto) {
+
+        super(codigo, nome, ataque, defesa, energia, win, lose, empate, combate, ponto);
+
     }
- 
+
 //Alterar método da superclasse polimorfismo
     @Override
     public int defesa() {
-        int defesa = super.defesa();
-        defesa =+ 3;
-        if (defesa < 2) {
-            defesa = 2;
-        }
-        return defesa;
+        return super.defesa() + 3;
     }
+    @Override
+    public String tipoBanco() {
+        return "Defensivo";
+}
 }
